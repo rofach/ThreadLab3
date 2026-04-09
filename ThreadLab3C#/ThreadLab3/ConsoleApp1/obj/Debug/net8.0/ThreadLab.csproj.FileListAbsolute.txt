@@ -1,0 +1,14 @@
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\bin\Debug\net8.0\ThreadLab.exe
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\bin\Debug\net8.0\ThreadLab.deps.json
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\bin\Debug\net8.0\ThreadLab.runtimeconfig.json
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\bin\Debug\net8.0\ThreadLab.dll
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\bin\Debug\net8.0\ThreadLab.pdb
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.AssemblyInfoInputs.cache
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.AssemblyInfo.cs
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.csproj.CoreCompileInputs.cache
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.dll
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\refint\ThreadLab.dll
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.pdb
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.genruntimeconfig.cache
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ref\ThreadLab.dll
