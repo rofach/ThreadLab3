@@ -15,8 +15,8 @@ public class Consumer
     {
         for (int i = 0; i < _consumeCount; i++)
         {
+            Thread.Sleep(2000);
             string item = _storage.Take();
-            Thread.Sleep(500);
         }
     }
 

@@ -12,7 +12,7 @@ public class Consumer implements Runnable {
         for (int i = 0; i < consumeCount; i++) {
             String item = storage.take();
             try {
-                Thread.sleep(500);
+                Thread.sleep(1000);
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
             }

@@ -12,3 +12,4 @@ D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\refi
 D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.pdb
 D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.genruntimeconfig.cache
 D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ref\ThreadLab.dll
+D:\projects\ThreadLab3\ThreadLab3C#\ThreadLab3\ConsoleApp1\obj\Debug\net8.0\ThreadLab.sourcelink.json

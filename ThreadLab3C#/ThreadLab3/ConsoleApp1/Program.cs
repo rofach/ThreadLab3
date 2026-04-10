@@ -4,25 +4,30 @@ public static class Program
 {
     static void Main(string[] args)
     {
-        int storageSize = 5;
-        int numProducers = 3;
-        int numConsumers = 6;
-        int itemsPerProducer = 3;
-        int itemsPerConsumer = 5;
+        int storageSize = 3;
+        int numProducers = 5;
+        int numConsumers = 3;
+        int totalItems = 20;
 
         var storage = new Storage(storageSize);
         //var storage = new StorageWithQueue(storageSize);
 
+        int baseItemsPerProducer = totalItems / numProducers;
+
         for (int i = 0; i < numProducers; i++)
         {
-            Producer producer = new Producer(itemsPerProducer, storage);
+            int items = baseItemsPerProducer + (i < totalItems % numProducers ? 1 : 0);
+            Producer producer = new Producer(items, storage);
             Thread producerThread = new Thread(producer.Produce);
             producerThread.Start();
         }
 
+        int baseItemsPerConsumer = totalItems / numConsumers;
+
         for (int i = 0; i < numConsumers; i++)
         {
-            Consumer consumer = new Consumer(itemsPerConsumer, storage);
+            int items = baseItemsPerConsumer + (i < totalItems % numConsumers ? 1 : 0);
+            Consumer consumer = new Consumer(items, storage);
             Thread consumerThread = new Thread(consumer.Consume);
             consumerThread.Start();
         }
