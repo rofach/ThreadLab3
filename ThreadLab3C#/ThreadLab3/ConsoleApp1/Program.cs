@@ -4,9 +4,9 @@ public static class Program
 {
     static void Main(string[] args)
     {
-        int storageSize = 3;
-        int numProducers = 5;
-        int numConsumers = 3;
+        int storageSize = 5;
+        int numProducers = 3;
+        int numConsumers = 6;
         int totalItems = 20;
 
         var storage = new Storage(storageSize);

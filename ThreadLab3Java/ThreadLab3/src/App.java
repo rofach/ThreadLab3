@@ -1,14 +1,17 @@
 public class App {
     public static void main(String[] args) throws Exception {
         int storageSize = 3;
-        int numProducers = 5;
-        int numConsumers = 3;
-        int totalItems = 20;
+        int numProducers = 3;
+        int numConsumers = 2;
+        int totalItems = 9;
 
         IStorage storage = new Storage(storageSize); 
         // IStorage storage = new StorageWithQueue(storageSize);
-        int itemsForProducer = totalItems / numProducers;
+
+        int baseItemsPerProducer = totalItems / numProducers;
+
         for (int i = 0; i < numProducers; i++) {          
+            int itemsForProducer = baseItemsPerProducer;
             if (i < totalItems % numProducers) {
                 itemsForProducer++;
             }
@@ -17,8 +20,10 @@ public class App {
             new Thread(producer).start();
         }
         
-        int itemsForConsumer = totalItems / numConsumers;
+        int baseItemsPerConsumer = totalItems / numConsumers;
+
         for (int i = 0; i < numConsumers; i++) {
+            int itemsForConsumer = baseItemsPerConsumer;
             if (i < totalItems % numConsumers) {
                 itemsForConsumer++;
             }

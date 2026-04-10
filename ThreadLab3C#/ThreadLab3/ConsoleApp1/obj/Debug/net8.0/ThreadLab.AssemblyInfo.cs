@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ThreadLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ea480a46dbc05799be7dca3c996c7064730718e7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+673a1b2cbfc752174dbf8cb4ed509017f8f114da")]
 [assembly: System.Reflection.AssemblyProductAttribute("ThreadLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ThreadLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
